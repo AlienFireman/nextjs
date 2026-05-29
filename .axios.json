@@ -1,0 +1,5 @@
+{
+  "type": "nextjs",
+  "devCommand": "npm run dev -- -p {PORT}",
+  "prodCommand": "npm run build && npm run start -- -p {PORT}"
+}
